@@ -1,0 +1,4 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:  30%|███       | 94/311 [00:00<00:00, 846.65it/s]Loading weights:  58%|█████▊    | 179/311 [00:00<00:00, 659.02it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 880.85it/s]
+quantized linear layers: 196 bits 3
+items 2203 sec/item 0.6393574591501161

@@ -1,0 +1,20 @@
+{
+  "post_words": 1027,
+  "subtitle_characters": 148,
+  "publication_images": 3,
+  "review_lines": 34,
+  "original_post_unchanged": true,
+  "source_hashes_unchanged": true,
+  "control_predictions_reconstructed": true,
+  "fold_sizes": [
+    441,
+    441,
+    441,
+    440,
+    440
+  ],
+  "public_text_scan": "passed",
+  "png_visual_inspection": "passed",
+  "historical_numerical_reproduction": "exact except timing and memory",
+  "corrected_calibration_intervals": "unchanged"
+}

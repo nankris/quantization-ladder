@@ -1,0 +1,91 @@
+{
+  "original": {
+    "BF16": {
+      "n": 150,
+      "correct": 60,
+      "accuracy": 40.0,
+      "picked_A": 122,
+      "gold_A": 39
+    },
+    "Q4_K_M": {
+      "n": 150,
+      "correct": 76,
+      "accuracy": 50.666666666666664,
+      "picked_A": 103,
+      "gold_A": 39
+    }
+  },
+  "split_counts": {
+    "train": 2203,
+    "validation": 566,
+    "test": 2203
+  },
+  "same_letter_count": 2932,
+  "same_letter_percent": 58.9702333065165,
+  "same_letter_soft_accuracy": 71.86221009549796,
+  "gguf_test_self_calibrated": {
+    "BF16": {
+      "original_letters": 39.809350885156604,
+      "centred_single_order": 71.85655923740354,
+      "mean_logprob": 79.3009532455742
+    },
+    "Q4_K_M": {
+      "original_letters": 48.84248751702224,
+      "centred_single_order": 69.08760780753518,
+      "mean_logprob": 77.62142532909668
+    },
+    "Q8_0": {
+      "original_letters": 40.3994552882433,
+      "centred_single_order": 71.53881071266454,
+      "mean_logprob": 78.80163413527008
+    },
+    "Q2_K": {
+      "original_letters": 25.056740807989108,
+      "centred_single_order": 26.690876078075355,
+      "mean_logprob": 38.53835678620064
+    }
+  },
+  "pooled": {
+    "BF16": {
+      "cyclic_accuracy": 79.92759452936444,
+      "cyclic_delta": 0.0,
+      "cyclic_delta_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "Q8_0": {
+      "cyclic_accuracy": 79.54545454545455,
+      "cyclic_delta": -0.3821399839098954,
+      "cyclic_delta_ci": [
+        -0.7642799678197908,
+        0.0
+      ]
+    },
+    "Q4_K_M": {
+      "cyclic_accuracy": 77.89621882542237,
+      "cyclic_delta": -2.0313757039420755,
+      "cyclic_delta_ci": [
+        -2.795655671761866,
+        -1.246983105390185
+      ]
+    },
+    "Q3_K_M": {
+      "cyclic_accuracy": 74.33628318584071,
+      "cyclic_delta": -5.591311343523732,
+      "cyclic_delta_ci": [
+        -6.657280772325021,
+        -4.525341914722445
+      ]
+    },
+    "Q2_K": {
+      "cyclic_accuracy": 38.93805309734513,
+      "cyclic_delta": -40.98954143201931,
+      "cyclic_delta_ci": [
+        -42.63877715205149,
+        -39.36041834271923
+      ]
+    }
+  },
+  "no_overlap_original": true
+}

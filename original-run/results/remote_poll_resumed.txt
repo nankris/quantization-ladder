@@ -1,5 +1,5 @@
 ╭───────────────────── Traceback (most recent call last) ──────────────────────╮
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/urll │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/urll │
 │ ib3/connectionpool.py:540 in _make_request                                   │
 │                                                                              │
 │    537 │   │                                                                 │
@@ -11,7 +11,7 @@
 │        timeout_value=read_timeout)                                           │
 │    543 │   │   │   raise                                                     │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/urll │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/urll │
 │ ib3/connection.py:638 in getresponse                                         │
 │                                                                              │
 │    635 │   │   _shutdown = getattr(self.sock, "shutdown", None)              │
@@ -90,7 +90,7 @@ TimeoutError: The read operation timed out
 The above exception was the direct cause of the following exception:
 
 ╭───────────────────── Traceback (most recent call last) ──────────────────────╮
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/requ │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/requ │
 │ ests/adapters.py:696 in send                                                 │
 │                                                                              │
 │   693 │   │   │   resolved_timeout = TimeoutSauce(connect=timeout,           │
@@ -103,7 +103,7 @@ The above exception was the direct cause of the following exception:
 │   699 │   │   │   │   body=request.body,  # type: ignore[arg-type]  #        │
 │       urllib3 stubs don't accept Iterable[bytes | str]                       │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/urll │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/urll │
 │ ib3/connectionpool.py:847 in urlopen                                         │
 │                                                                              │
 │    844 │   │   │   elif isinstance(new_e, (OSError, HTTPException)):         │
@@ -115,7 +115,7 @@ The above exception was the direct cause of the following exception:
 │    849 │   │   │   )                                                         │
 │    850 │   │   │   retries.sleep()                                           │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/urll │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/urll │
 │ ib3/util/retry.py:510 in increment                                           │
 │                                                                              │
 │   507 │   │   elif error and self._is_read_error(error):                     │
@@ -127,7 +127,7 @@ The above exception was the direct cause of the following exception:
 │   512 │   │   │   │   read -= 1                                              │
 │   513                                                                        │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/urll │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/urll │
 │ ib3/util/util.py:39 in reraise                                               │
 │                                                                              │
 │   36 │   try:                                                                │
@@ -138,7 +138,7 @@ The above exception was the direct cause of the following exception:
 │   41 │   │   value = None  # type: ignore[assignment]                        │
 │   42 │   │   tb = None                                                       │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/urll │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/urll │
 │ ib3/connectionpool.py:793 in urlopen                                         │
 │                                                                              │
 │    790 │   │   │   response_conn = conn if not release_conn else None        │
@@ -149,7 +149,7 @@ The above exception was the direct cause of the following exception:
 │    795 │   │   │   │   method,                                               │
 │    796 │   │   │   │   url,                                                  │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/urll │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/urll │
 │ ib3/connectionpool.py:542 in _make_request                                   │
 │                                                                              │
 │    539 │   │   try:                                                          │
@@ -161,7 +161,7 @@ The above exception was the direct cause of the following exception:
 │    544 │   │                                                                 │
 │    545 │   │   # Set properties that are used by the pooling layer.          │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/urll │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/urll │
 │ ib3/connectionpool.py:373 in _raise_timeout                                  │
 │                                                                              │
 │    370 │   │   """Is the error actually a timeout? Will raise a ReadTimeout  │
@@ -181,7 +181,7 @@ t1-0.prod.colab.dev', port=443): Read timed out. (read timeout=10)
 During handling of the above exception, another exception occurred:
 
 ╭───────────────────── Traceback (most recent call last) ──────────────────────╮
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
 │ b_cli/commands/execution.py:227 in exec_command                              │
 │                                                                              │
 │   224 │   │   │   )                                                          │
@@ -192,7 +192,7 @@ During handling of the above exception, another exception occurred:
 │   229 │   try:                                                               │
 │   230 │   │   is_nb = file and file.endswith(".ipynb")                       │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
 │ b_cli/commands/execution.py:217 in exec_command                              │
 │                                                                              │
 │   214 │   )                                                                  │
@@ -205,7 +205,7 @@ During handling of the above exception, another exception occurred:
 │   219 │   │   )                                                              │
 │   220 │   except Exception as e:                                             │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
 │ b_cli/runtime.py:243 in execute_code                                         │
 │                                                                              │
 │   240 │   │   │   # execute_interactive returns the raw reply message        │
@@ -217,7 +217,7 @@ During handling of the above exception, another exception occurred:
 │   245 │   │   │   │   return []                                              │
 │   246 │   │   │   outputs = reply.get("outputs", [])                         │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
 │ b_cli/runtime.py:168 in kernel_client                                        │
 │                                                                              │
 │   165 │   │   │   │   │   │   )                                              │
@@ -228,7 +228,7 @@ During handling of the above exception, another exception occurred:
 │   170 │   │   │   │   │   raise e                                            │
 │   171                                                                        │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/cola │
 │ b_cli/runtime.py:122 in kernel_client                                        │
 │                                                                              │
 │   119 │   │   │   │   │   else:                                              │
@@ -240,7 +240,7 @@ During handling of the above exception, another exception occurred:
 │   124 │   │   │   │   │   │   **{_token_kw: self.token},                     │
 │   125 │   │   │   │   │   │   kernel_id=self.kernel_id,                      │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
 │ ter_kernel_client/client.py:166 in __init__                                  │
 │                                                                              │
 │   163 │   │   self, kernel_id: str | None = None, log: logging.Logger | None │
@@ -253,7 +253,7 @@ During handling of the above exception, another exception occurred:
 │   168 │   │   # we will try to connect to it.                                │
 │   169 │   │   self._own_kernel = self._manager.kernel is None                │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
 │ ter_kernel_client/manager.py:101 in __init__                                 │
 │                                                                              │
 │    98 │   │   │   │   "execution_state": "unknown",                          │
@@ -265,7 +265,7 @@ During handling of the above exception, another exception occurred:
 │   103 │   @property                                                          │
 │   104 │   def has_kernel(self):                                              │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
 │ ter_kernel_client/manager.py:176 in refresh_model                            │
 │                                                                              │
 │   173 │   │                                                                  │
@@ -278,7 +278,7 @@ During handling of the above exception, another exception occurred:
 │   179 │   │   │   │   self.log.warning("Kernel not found at: %s",            │
 │       self.kernel_url)                                                       │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/jupy │
 │ ter_kernel_client/manager.py:44 in fetch                                     │
 │                                                                              │
 │    41 │   │   headers["Authorization"] = f"Bearer {token}"                   │
@@ -289,7 +289,7 @@ During handling of the above exception, another exception occurred:
 │    46 │   return response                                                    │
 │    47                                                                        │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/requ │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/requ │
 │ ests/api.py:87 in get                                                        │
 │                                                                              │
 │    84 │   :rtype: requests.Response                                          │
@@ -301,7 +301,7 @@ During handling of the above exception, another exception occurred:
 │    90 def options(url: _t.UriType, **kwargs: Unpack[_t.RequestKwargs]) ->    │
 │       Response:                                                              │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/requ │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/requ │
 │ ests/api.py:71 in request                                                    │
 │                                                                              │
 │    68 │   # avoid leaving sockets open which can trigger a ResourceWarning   │
@@ -313,7 +313,7 @@ During handling of the above exception, another exception occurred:
 │    73                                                                        │
 │    74 def get(                                                               │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/requ │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/requ │
 │ ests/sessions.py:651 in request                                              │
 │                                                                              │
 │   648 │   │   │   "allow_redirects": allow_redirects,                        │
@@ -324,7 +324,7 @@ During handling of the above exception, another exception occurred:
 │   653 │   │   return resp                                                    │
 │   654                                                                        │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/requ │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/requ │
 │ ests/sessions.py:784 in send                                                 │
 │                                                                              │
 │   781 │   │   start = preferred_clock()                                      │
@@ -335,7 +335,7 @@ During handling of the above exception, another exception occurred:
 │   786 │   │   # Total elapsed time of the request (approximately)            │
 │   787 │   │   elapsed = preferred_clock() - start                            │
 │                                                                              │
-│ /workspace/tools/uv-tools/google-colab-cli/lib/python3.12/site-packages/requ │
+│ <local-env>/uv-tools/google-colab-cli/lib/python3.12/site-packages/requ │
 │ ests/adapters.py:742 in send                                                 │
 │                                                                              │
 │   739 │   │   │   │   # This branch is for urllib3 versions earlier than     │

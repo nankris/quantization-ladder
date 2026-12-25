@@ -1,7 +1,7 @@
-/workspace/work/tig/122b-quant-ladder-logprob/figures/screenshots/first.png (1203, 530)
-/workspace/work/tig/122b-quant-ladder-logprob/figures/screenshots/flaw.png (1038, 244)
-/workspace/work/tig/122b-quant-ladder-logprob/figures/screenshots/fixed.png (1038, 270)
-/workspace/work/tig/122b-quant-ladder-logprob/figures/screenshots/verdict.png (1038, 218)
+quant-ladder-logprob/figures/screenshots/first.png (1203, 530)
+quant-ladder-logprob/figures/screenshots/flaw.png (1038, 244)
+quant-ladder-logprob/figures/screenshots/fixed.png (1038, 270)
+quant-ladder-logprob/figures/screenshots/verdict.png (1038, 218)
 # Quantization: five formats, one model
 
 **4-bit kept 126.7% of the accuracy at 33.1% of the size.**

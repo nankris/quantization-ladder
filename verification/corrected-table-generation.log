@@ -1,0 +1,25 @@
+| Variant | Original letters | Letter-centred (test-fitted) | 4-rotation mean logprob |
+|---|---:|---:|---:|
+| GGUF BF16 | 39.8% | 71.9% | 79.3% |
+| GGUF Q4_K_M | 48.8% | 69.1% | 77.6% |
+| bf16, this harness | 40.1% | 72.0% | 78.8% |
+| 4-bit asymmetric RTN | 48.1% | 70.1% | 75.6% |
+| 4-bit symmetric RTN | 25.9% | 44.3% | 69.9% |
+| 3-bit symmetric RTN | 25.3% | 25.3% | 26.2% |
+ | 4-bit variant vs its bf16 reference | Original letters | Letter-centred (test-fitted) | 4-rotation mean logprob |
+|---|---:|---:|---:|
+| Q4_K_M (imatrix GGUF) | +9.03 [+7.63, +10.39] | -2.77 [-4.27, -1.32] | -1.68 [-2.86, -0.50] |
+| 4-bit asymmetric RTN | +7.99 [+6.54, +9.49] | -1.91 [-3.68, -0.14] | -3.22 [-4.63, -1.82] |
+| 4-bit symmetric RTN | -14.21 [-15.75, -12.71] | -27.73 [-30.00, -25.51] | -8.94 [-10.80, -7.08] |
+| 3-bit symmetric RTN | -14.75 [-16.34, -13.16] | -46.71 [-49.30, -44.08] | -52.66 [-55.06, -50.20] |
+ | Q4_K_M minus BF16, letter-calibrated | n | Δ pp [95% CI] |
+|---|---:|---:|
+| Test only, offsets fitted once on train (fixed) | 2,203 | -2.72 [-4.18, -1.27] |
+| Test only, offsets refitted in every bootstrap draw | 2,203 | -2.72 [-4.09, -1.00] |
+| All items, 5-fold cross-fitted offsets | 4,972 | -2.84 [-3.82, -1.87] |
+| Train split, cross-fitted | 2,203 | -2.81 [-4.31, -1.32] |
+| Validation split, cross-fitted | 566 | -3.53 [-6.54, -0.53] |
+| Test split, cross-fitted | 2,203 | -2.68 [-4.13, -1.23] |
+| Train, offsets fitted on test+validation | 2,203 | -2.86 [-4.31, -1.36] |
+| *Same items, uncorrected original letters (all items)* | 4,972 | +9.51 [+8.59, +10.46] |
+
